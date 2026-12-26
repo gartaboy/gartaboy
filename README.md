@@ -44,14 +44,6 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 
----
-
-### ^_^ GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gartaboy&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gartaboy&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
 
 <div align="center">
   <br>
