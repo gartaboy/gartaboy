@@ -47,6 +47,17 @@
 
 ---
 
+### Find Me On
+
+<p>
+  <a href="https://t.me/poldmin">
+    <img src="https://img.shields.io/badge/Telegram-@poldmin-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <img src="https://img.shields.io/badge/Discord-poldmin-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</p>
+
+---
+
 <div align="center">
   <br>
   <sub>bye!!</sub>
