@@ -47,5 +47,5 @@
 
 <div align="center">
   <br>
-  <sub>bye</sub>
+  <sub>bye!!</sub>
 </div>
